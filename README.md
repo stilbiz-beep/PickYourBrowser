@@ -60,7 +60,8 @@ Settings are stored in `%APPDATA%\PickYourBrowser\settings.json`.
 
 Needs the [.NET 10 SDK](https://dotnet.microsoft.com/download). Works on Windows, and cross-compiles from macOS/Linux.
 
-Releases are built by GitHub Actions: push a tag such as `v1.0.4` and
+Releases are built by GitHub Actions: open **Actions → Release → Run workflow** and enter a version
+(or push a tag such as `v1.0.4`), and
 `.github/workflows/release.yml` builds the zips and the Inno Setup installer and publishes a pre-release.
 
 ```powershell
