@@ -19,6 +19,11 @@ flyout styled after the Windows 11 clipboard history (Win+V) and lets you choose
 
 ## Install
 
+**Easiest:** download `PickYourBrowser-Setup-<version>.exe` from [Releases](https://github.com/stilbiz-beep/PickYourBrowser/releases)
+and run it. It installs for your account only and can be removed from Settings → Apps → Installed apps.
+
+**Or from a zip:**
+
 1. Download `PickYourBrowser-win-x64.zip` (self-contained, no extra downloads) and extract it.
    `PickYourBrowser-win-x64-small.zip` is ~200 KB but needs the .NET 10 Desktop Runtime
    (`winget install Microsoft.DotNet.DesktopRuntime.10`).
@@ -54,6 +59,9 @@ Settings are stored in `%APPDATA%\PickYourBrowser\settings.json`.
 ## Build from source
 
 Needs the [.NET 10 SDK](https://dotnet.microsoft.com/download). Works on Windows, and cross-compiles from macOS/Linux.
+
+Releases are built by GitHub Actions: push a tag such as `v1.0.4` and
+`.github/workflows/release.yml` builds the zips and the Inno Setup installer and publishes a pre-release.
 
 ```powershell
 ./build.ps1          # writes dist/PickYourBrowser-win-x64.zip and dist/PickYourBrowser-win-x64-small.zip
